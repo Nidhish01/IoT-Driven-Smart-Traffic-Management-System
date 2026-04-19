@@ -1,0 +1,69 @@
+{
+    "heavy_traffic_threshold": 5,
+    "detection_region": {
+        "x1": 325,
+        "x2": 635,
+        "vertices1": [
+            [
+                465,
+                350
+            ],
+            [
+                609,
+                350
+            ],
+            [
+                510,
+                630
+            ],
+            [
+                2,
+                630
+            ]
+        ],
+        "vertices2": [
+            [
+                678,
+                350
+            ],
+            [
+                815,
+                350
+            ],
+            [
+                1203,
+                630
+            ],
+            [
+                743,
+                630
+            ]
+        ]
+    },
+    "lane_threshold": 609,
+    "display_positions": {
+        "left_lane": [
+            10,
+            50
+        ],
+        "right_lane": [
+            820,
+            50
+        ],
+        "kpi_start": [
+            10,
+            200
+        ]
+    },
+    "speed_calculation": {
+        "pixels_to_meters": 0.1,
+        "min_speed": 5,
+        "max_speed": 120,
+        "speed_smoothing_frames": 10
+    },
+    "kpi_settings": {
+        "road_capacity_left": 15,
+        "road_capacity_right": 15,
+        "stationary_threshold": 5
+    }
+}
